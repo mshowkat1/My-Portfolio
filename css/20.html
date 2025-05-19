@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<head>
+</head>
+<body>
+    <input type="number" id="num1" placeholder="Enter first number">
+    <input type="number" id="num2" placeholder="Enter second number">
+    <select id="operation">
+        <option value="add">Add</option>
+        <option value="subtract">Subtract</option>
+        <option value="multiply">Multiply</option>
+        <option value="divide">Divide</option>
+    </select>
+    <button onclick="performCalculation()">Calculate</button>
+    <p id="result"></p>
+
+    <script>
+        function calculate(operation, num1, num2) {
+            switch(operation) {
+                case 'add':
+                    return num1 + num2;
+                case 'subtract':
+                    return num1 - num2;
+                case 'multiply':
+                    return num1 * num2;
+                case 'divide':
+                    return num1 / num2;
+                default:
+                    return 'Invalid operation';
+            }
+        }
+
+       
+    </script>
+</body>
+</html>
